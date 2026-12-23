@@ -4,3 +4,7 @@ description: "Local SQLite fact memory for Hermes Agent — FTS5 + optional Olla
 author: Abdullah Alotaibi
 license: MIT
 requires_hermes: ">=1.0.0"
+provides_tools:
+- zakira_memory
+provides_hooks: []
+provides_middleware: []
