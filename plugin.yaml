@@ -1,0 +1,6 @@
+name: zakira
+version: "1.0.0"
+description: "Local SQLite fact memory for Hermes Agent — FTS5 + optional Ollama-vector recall, facts with lifetimes, provenance and trust, no LLM calls inside the plugin (the agent synthesises in its own turn)."
+author: Abdullah Alotaibi
+license: MIT
+requires_hermes: ">=1.0.0"

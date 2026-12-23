@@ -1,0 +1,38 @@
+name: tests
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+        python-version: ["3.11", "3.14"]
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+
+      - name: Fetch hermes-agent source (only `agent.memory_provider` is imported)
+        uses: actions/checkout@v4
+        with:
+          repository: NousResearch/hermes-agent
+          path: hermes-agent
+          fetch-depth: 1
+
+      - name: Unit tests
+        working-directory: tests
+        env:
+          HERMES_AGENT_SRC: ${{ github.workspace }}/hermes-agent
+        run: python -m unittest test_store test_extract test_embed test_migrate test_provider_contract test_no_llm_calls -v
+
+      - name: Recall eval (FTS5 only — no Ollama in CI)
+        env:
+          HERMES_AGENT_SRC: ${{ github.workspace }}/hermes-agent
+        run: python evals/run_eval.py --mode fts

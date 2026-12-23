@@ -1,0 +1,286 @@
+{
+  "seed": [
+    {
+      "id": "1",
+      "text": "The spare key to the workshop is kept in the blue tin on the top shelf."
+    },
+    {
+      "id": "2",
+      "text": "Team standup moved from Monday to Sunday evenings."
+    },
+    {
+      "id": "3",
+      "text": "The office wifi password is changed on the first day of each quarter."
+    },
+    {
+      "id": "4",
+      "text": "Layla's birthday is the 4th of March."
+    },
+    {
+      "id": "5",
+      "text": "The car's service is due every 10,000 kilometres."
+    },
+    {
+      "id": "6",
+      "text": "The landlord's number is in the kitchen drawer address book."
+    },
+    {
+      "id": "7",
+      "text": "The cat's name is Mochi and the vet is on Salem Street."
+    },
+    {
+      "id": "8",
+      "text": "Coffee is ordered from the roaster on Thursdays."
+    },
+    {
+      "id": "9",
+      "text": "The passport expires in August 2029."
+    },
+    {
+      "id": "10",
+      "text": "The library card needs renewing before the summer."
+    },
+    {
+      "id": "11",
+      "text": "The spare tyre sits under the boot floor mat."
+    },
+    {
+      "id": "12",
+      "text": "The electricity meter reading goes to the landlord by the 25th."
+    },
+    {
+      "id": "13",
+      "text": "The gym locker code is 4417."
+    },
+    {
+      "id": "14",
+      "text": "The parcel for the neighbours is with the concierge."
+    },
+    {
+      "id": "15",
+      "text": "The house alarm code was changed after the painters left."
+    },
+    {
+      "id": "16",
+      "text": "Fluoride toothpaste is not allowed — it causes a rash."
+    },
+    {
+      "id": "17",
+      "text": "The annual insurance renewal quote arrives in November."
+    },
+    {
+      "id": "18",
+      "text": "The bike repair shop is next to the bakery on Wilson Road."
+    },
+    {
+      "id": "19",
+      "text": "The office printer uses A4 paper, not letter size."
+    },
+    {
+      "id": "20",
+      "text": "The pharmacist said the tablets should be taken with food."
+    },
+    {
+      "id": "21",
+      "text": "The flight to Ankara is booked for the 18th of April."
+    },
+    {
+      "id": "22",
+      "text": "The water filter cartridge is replaced every six months."
+    },
+    {
+      "id": "23",
+      "text": "The window cleaner comes on the second Tuesday of the month."
+    },
+    {
+      "id": "24",
+      "text": "The guitar strings are kept in the hard case."
+    },
+    {
+      "id": "25",
+      "text": "The password for the shared folder is rotated every Friday."
+    }
+  ],
+  "queries": [
+    {
+      "q": "When is team standup?",
+      "expect": [
+        "2"
+      ]
+    },
+    {
+      "q": "Where is the spare key to the workshop?",
+      "expect": [
+        "1"
+      ]
+    },
+    {
+      "q": "What is the office wifi password rule?",
+      "expect": [
+        "3"
+      ]
+    },
+    {
+      "q": "When is Layla's birthday?",
+      "expect": [
+        "4"
+      ]
+    },
+    {
+      "q": "How often does the car need servicing?",
+      "expect": [
+        "5"
+      ]
+    },
+    {
+      "q": "How do I reach the landlord?",
+      "expect": [
+        "6"
+      ]
+    },
+    {
+      "q": "What is their pet's name?",
+      "expect": [
+        "7"
+      ]
+    },
+    {
+      "q": "Which day is coffee ordered?",
+      "expect": [
+        "8"
+      ]
+    },
+    {
+      "q": "When does the passport expire?",
+      "expect": [
+        "9"
+      ]
+    },
+    {
+      "q": "Where is the spare tyre?",
+      "expect": [
+        "11"
+      ]
+    },
+    {
+      "q": "When must the meter reading be sent?",
+      "expect": [
+        "12"
+      ]
+    },
+    {
+      "q": "What's the code for the gym locker?",
+      "expect": [
+        "13"
+      ]
+    },
+    {
+      "q": "Who has the parcel for the neighbours?",
+      "expect": [
+        "14"
+      ]
+    },
+    {
+      "q": "What's the house alarm code?",
+      "expect": [
+        "15"
+      ]
+    },
+    {
+      "q": "Which toothpaste is off limits?",
+      "expect": [
+        "16"
+      ]
+    },
+    {
+      "q": "When does the insurance renewal arrive?",
+      "expect": [
+        "17"
+      ]
+    },
+    {
+      "q": "Where is the bike repair shop?",
+      "expect": [
+        "18"
+      ]
+    },
+    {
+      "q": "What paper does the office printer take?",
+      "expect": [
+        "19"
+      ]
+    },
+    {
+      "q": "Should the tablets be taken with food?",
+      "expect": [
+        "20"
+      ]
+    },
+    {
+      "q": "When is the flight to Ankara?",
+      "expect": [
+        "21"
+      ]
+    },
+    {
+      "q": "How often is the water filter cartridge replaced?",
+      "expect": [
+        "22"
+      ]
+    },
+    {
+      "q": "When does the window cleaner come?",
+      "expect": [
+        "23"
+      ]
+    },
+    {
+      "q": "Where are the guitar strings kept?",
+      "expect": [
+        "24"
+      ]
+    },
+    {
+      "q": "What is the password for the shared folder?",
+      "expect": [
+        "25"
+      ]
+    },
+    {
+      "q": "Which pet do they own?",
+      "expect": [
+        "7"
+      ]
+    },
+    {
+      "q": "How do I contact the property owner?",
+      "expect": [
+        "6"
+      ]
+    },
+    {
+      "q": "When does the weekly meeting happen?",
+      "expect": [
+        "2"
+      ]
+    },
+    {
+      "q": "How frequently should the vehicle be maintained?",
+      "expect": [
+        "5"
+      ]
+    },
+    {
+      "q": "When do they fly out?",
+      "expect": [
+        "21"
+      ]
+    },
+    {
+      "q": "What is forbidden because of a skin reaction?",
+      "expect": [
+        "16"
+      ]
+    }
+  ]
+}
