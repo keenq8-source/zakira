@@ -15,13 +15,15 @@ agent does the thinking in the turn it is already paying for.
 ## Quick start
 
 ```bash
-git clone https://github.com/keenq8-source/zakira
-cp -r zakira ~/.hermes/plugins/zakira            # Windows: %LOCALAPPDATA%\hermes\plugins\zakira
+hermes plugins install keenq8-source/zakira      # or: git clone https://github.com/keenq8-source/zakira
 
 hermes memory status                              # → zakira: installed, available
 hermes config set memory.provider zakira
 hermes gateway restart                            # or restart the Desktop app
 ```
+
+Manual install (any environment): copy the repo folder to `~/.hermes/plugins/zakira`
+(`%LOCALAPPDATA%\hermes\plugins\zakira` on Windows).
 
 Optional semantic recall (a few minutes once):
 
@@ -130,6 +132,7 @@ python migrate_mnemosyne.py --vault ~/hermes-memory-vault   # read-only, idempot
 ## Limits (1.0.0)
 
 - No stemming beyond plural-strip + FTS prefix; synonyms need the vector side.
+- Vector recall is a pure-Python cosine over every embedded fact: ~0.1 s for a few hundred facts, about 1 s at 5,000 (FTS5 stays ~10 ms). Fine for a personal store; a cap or numpy acceleration is the fix if it ever hurts.
 - No decay scheduler — trust changes only via the tool.
 - Contradiction detection is a heuristic (same entity, ≥60% token overlap): a prompt to look, not a verdict.
 - Entities are capitalised Latin words and `#hashtags` (deterministic, cheap).
