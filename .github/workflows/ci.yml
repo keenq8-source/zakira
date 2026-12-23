@@ -3,6 +3,9 @@ name: tests
 on:
   push:
   pull_request:
+  schedule:
+    - cron: '0 13 * * 1'   # Mondays 16:00 Kuwait (UTC+3) — runs the suite against hermes-agent main
+  workflow_dispatch:
 
 jobs:
   test:
